@@ -77,11 +77,13 @@ export default function Portfolio() {
               <a href="#projects" className="bg-white text-black px-6 py-3 rounded-xl">
                 Projects
               </a>
+
+              <a href="https://github.com/PulcherieM" target="_blank" className="bg-white text-black px-6 py-3 rounded-xl transition" > GitHub </a> <a href="https://www.linkedin.com/in/pulcherie/" target="_blank" className="bg-white text-black px-6 py-3 rounded-xl transition" > LinkedIn </a>
             </div>
           </div>
 
           <div className="flex justify-center">
-            <div className="w-72 h-72 rounded-2xl bg-zinc-900 border border-zinc-700 flex items-center justify-center">
+            <div className="w-100 h-100 rounded-2xl bg-zinc-900 border border-zinc-700 flex items-center justify-center">
                <img
                   src="/images/profile.png"
                   alt="Profile"
